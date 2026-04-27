@@ -6,7 +6,7 @@ $pass = '';
 $dbname = 'school';
 $port = 3307;      
 
-// 创建连接（
+
 $conn = new mysqli($host, $user, $pass, $dbname, $port);
 
 // 检查连接
