@@ -49,7 +49,6 @@ INSERT INTO `student` (`id`, `realname`, `gender`) VALUES
 
 --
 -- 表的索引 `student`
---
 ALTER TABLE `student`
   ADD PRIMARY KEY (`id`);
 
